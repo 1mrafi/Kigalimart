@@ -16,116 +16,102 @@ body {
   background: #f1f3f6;
 }
 
-/* Header */
 header {
-  background: #131921;
+  background: linear-gradient(90deg,#1f7a4d,#2fbf71);
   color: white;
-  padding: 15px;
+  padding: 18px;
   text-align: center;
-  font-size: 26px;
-  font-weight: 600;
+  font-size: 24px;
 }
 
 /* Container */
 .container {
-  max-width: 1100px;
+  max-width: 500px;
   margin: auto;
-  padding: 15px;
+  padding: 10px;
 }
 
-/* Box */
 .box {
   background: white;
-  padding: 20px;
-  border-radius: 10px;
+  padding: 15px;
+  border-radius: 15px;
   margin-bottom: 20px;
 }
 
-/* Grid */
+/* 🔥 Slider */
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-  gap: 20px;
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  scroll-snap-type: x mandatory;
+  padding: 10px;
 }
 
-/* Card */
+.grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* 🔥 Card (smaller width for preview) */
 .card {
-  background: white;
-  border-radius: 12px;
+  min-width: 85%;
+  scroll-snap-align: center;
+  border-radius: 20px;
   overflow: hidden;
-  border: 1px solid #ddd;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
   transition: 0.3s;
 }
 
-.card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+/* 🔥 Popup Effect */
+.card:active {
+  transform: scale(0.97);
 }
 
-/* Image Top */
+/* Image */
 .card img {
   width: 100%;
-  height: 180px;
+  height: 200px;
   object-fit: cover;
 }
 
 /* Content */
 .card-content {
   padding: 15px;
-  text-align: left;
+  text-align: center;
 }
 
 .title {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 600;
 }
 
-/* Price */
 .price {
   margin-top: 5px;
-  font-size: 20px;
+  font-size: 22px;
   font-weight: bold;
-  color: #B12704; /* Amazon style */
+  color: #2fbf71;
 }
 
-/* Description */
 .desc {
   margin-top: 10px;
   font-size: 14px;
   color: #555;
-  line-height: 1.4;
 }
 
 /* Button */
 .btn {
   display: block;
   margin-top: 12px;
-  padding: 10px;
-  text-align: center;
-  background: #FFD814;
-  color: black;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: 500;
-}
-
-.btn:hover {
-  background: #f7ca00;
-}
-
-/* WhatsApp Box */
-.contact {
-  text-align: center;
-}
-
-.whatsapp-btn {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 12px 20px;
+  padding: 12px;
   background: #25D366;
   color: white;
-  border-radius: 6px;
+  border-radius: 8px;
   text-decoration: none;
+}
+
+/* Contact */
+.contact {
+  text-align: center;
 }
 
 /* Map */
@@ -151,88 +137,76 @@ footer {
 
 <div class="container">
 
+<!-- Products -->
 <div class="box">
-<h3>🛒 Available Products</h3>
+<h3>🔥 Swipe Products</h3>
 
 <div class="grid">
 
-<!-- White Beans -->
+<!-- Card 1 -->
 <div class="card">
   <img src="https://i.postimg.cc/SYbqkqwy/black-eyed-beans.jpg">
   <div class="card-content">
     <div class="title">White Beans</div>
     <div class="price">700 RWF / kg</div>
-
     <div class="desc">
-      Fresh and clean white beans. High protein and perfect for daily meals.
-      Soft texture and very healthy for your family.
+      Fresh and clean beans. High protein and very healthy for daily meals.
     </div>
-
-    <a href="https://wa.me/250795467433?text=I want White Beans" class="btn">
-      Order Now
-    </a>
+    <a href="https://wa.me/250795467433?text=I want White Beans" class="btn">Order Now</a>
   </div>
 </div>
 
-<!-- Red Beans -->
+<!-- Card 2 -->
 <div class="card">
   <img src="https://i.postimg.cc/H81HdHfx/red-beans.jpg">
   <div class="card-content">
     <div class="title">Red Beans</div>
     <div class="price">800 RWF / kg</div>
-
     <div class="desc">
-      Premium quality red beans with rich flavor.
-      Perfect for traditional dishes and nutritious meals.
+      Premium quality beans with rich taste. Best for traditional cooking.
     </div>
-
-    <a href="https://wa.me/250795467433?text=I want Red Beans" class="btn">
-      Order Now
-    </a>
+    <a href="https://wa.me/250795467433?text=I want Red Beans" class="btn">Order Now</a>
   </div>
 </div>
 
-<!-- Mixed Beans -->
+<!-- Card 3 -->
 <div class="card">
   <img src="https://i.postimg.cc/dZcvwvzV/beans-colorful-e1617148838770.jpg">
   <div class="card-content">
     <div class="title">Mixed Beans</div>
     <div class="price">1000 RWF / kg</div>
-
     <div class="desc">
-      A healthy mix of colorful beans. Full of nutrition and energy.
-      Best for balanced diet and healthy lifestyle.
+      Healthy mix of beans full of energy and nutrition for your family.
     </div>
-
-    <a href="https://wa.me/250795467433?text=I want Mixed Beans" class="btn">
-      Order Now
-    </a>
+    <a href="https://wa.me/250795467433?text=I want Mixed Beans" class="btn">Order Now</a>
   </div>
 </div>
 
 </div>
 </div>
 
-<!-- WhatsApp -->
+<!-- Contact -->
 <div class="box contact">
-<h3>Quick Contact</h3>
-<p>+250 795 467 433</p>
-<a href="https://wa.me/250795467433" class="whatsapp-btn">
-Chat on WhatsApp
-</a>
+<h3>Quick Order</h3>
+<p>📞 +250 795 467 433</p>
+<a href="https://wa.me/250795467433" class="btn">Chat on WhatsApp</a>
 </div>
 
-<!-- Location -->
+<!-- ✅ Location Back Added -->
 <div class="box contact">
-<h3>Our Location</h3>
+<h3>📍 Our Location</h3>
 <p>District: Nyanza, Sector: Ntyazo, Cell: Kagunga</p>
-<iframe class="map" src="https://maps.google.com/maps?q=District%20Nyanza%20Ntyazo%20Kagunga&output=embed"></iframe>
+
+<iframe class="map"
+src="https://maps.google.com/maps?q=District%20Nyanza%20Ntyazo%20Kagunga&output=embed">
+</iframe>
+
 </div>
 
 </div>
 
 <footer>
-© 2026 KigaliMart - Fresh Beans Supplier
+© 2026 KigaliMart
 </footer>
 
 </body>
