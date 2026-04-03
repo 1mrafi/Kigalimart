@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KigaliMart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f1f3f6;
+}
+
+/* Header */
+header {
+  background: #131921;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 15px;
+}
+
+/* Box */
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Image Top */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-content {
+  padding: 15px;
+  text-align: left;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Price */
+.price {
+  margin-top: 5px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #B12704; /* Amazon style */
+}
+
+/* Description */
+.desc {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Button */
+.btn {
+  display: block;
+  margin-top: 12px;
+  padding: 10px;
+  text-align: center;
+  background: #FFD814;
+  color: black;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #f7ca00;
+}
+
+/* WhatsApp Box */
+.contact {
+  text-align: center;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #25D366;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Map */
+.map {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<header>KigaliMart</header>
+
+<div class="container">
+
+<div class="box">
+<h3>🛒 Available Products</h3>
+
+<div class="grid">
+
+<!-- White Beans -->
+<div class="card">
+  <img src="https://i.postimg.cc/SYbqkqwy/black-eyed-beans.jpg">
+  <div class="card-content">
+    <div class="title">White Beans</div>
+    <div class="price">700 RWF / kg</div>
+
+    <div class="desc">
+      Fresh and clean white beans. High protein and perfect for daily meals.
+      Soft texture and very healthy for your family.
+    </div>
+
+    <a href="https://wa.me/250795467433?text=I want White Beans" class="btn">
+      Order Now
+    </a>
+  </div>
+</div>
+
+<!-- Red Beans -->
+<div class="card">
+  <img src="https://i.postimg.cc/H81HdHfx/red-beans.jpg">
+  <div class="card-content">
+    <div class="title">Red Beans</div>
+    <div class="price">800 RWF / kg</div>
+
+    <div class="desc">
+      Premium quality red beans with rich flavor.
+      Perfect for traditional dishes and nutritious meals.
+    </div>
+
+    <a href="https://wa.me/250795467433?text=I want Red Beans" class="btn">
+      Order Now
+    </a>
+  </div>
+</div>
+
+<!-- Mixed Beans -->
+<div class="card">
+  <img src="https://i.postimg.cc/dZcvwvzV/beans-colorful-e1617148838770.jpg">
+  <div class="card-content">
+    <div class="title">Mixed Beans</div>
+    <div class="price">1000 RWF / kg</div>
+
+    <div class="desc">
+      A healthy mix of colorful beans. Full of nutrition and energy.
+      Best for balanced diet and healthy lifestyle.
+    </div>
+
+    <a href="https://wa.me/250795467433?text=I want Mixed Beans" class="btn">
+      Order Now
+    </a>
+  </div>
+</div>
+
+</div>
+</div>
+
+<!-- WhatsApp -->
+<div class="box contact">
+<h3>Quick Contact</h3>
+<p>+250 795 467 433</p>
+<a href="https://wa.me/250795467433" class="whatsapp-btn">
+Chat on WhatsApp
+</a>
+</div>
+
+<!-- Location -->
+<div class="box contact">
+<h3>Our Location</h3>
+<p>District: Nyanza, Sector: Ntyazo, Cell: Kagunga</p>
+<iframe class="map" src="https://maps.google.com/maps?q=District%20Nyanza%20Ntyazo%20Kagunga&output=embed"></iframe>
+</div>
+
+</div>
+
+<footer>
+© 2026 KigaliMart - Fresh Beans Supplier
+</footer>
+
+</body>
+</html>
